@@ -14,7 +14,7 @@ Contact: **m.tran[at]fu-berlin.de**
 
 ## Work in Progress
 **Pulled Apart: Spatial Wage Inequality in Advanced Economies, 1975–2019** <br>
-with Sébastien Breau, Luis Bauluz, Pawel Bukowski, Mark Fransham, Annie Lee, Neil Lee, Margarita López Forero, Clément Malgouyres, Filip Novokmet, Moritz Schularick and Gregory Verdugo <br> New draft available soon (Q4 2026) | [Website](https://regional-inequality.org)
+with Sébastien Breau, Luis Bauluz, Pawel Bukowski, Mark Fransham, Annie Lee, Neil Lee, Margarita López Forero, Clément Malgouyres, Filip Novokmet, Moritz Schularick and Gregory Verdugo <br> New draft available soon (Q1 2027) | [Website](https://regional-inequality.org)
 <details> 
 <summary>Abstract</summary>
 We build the first harmonized database on spatial wage inequality from administrative microdata across Canada, France, Germany, the UK and the US since the mid-1970s. Over the past four decades, spatial wage inequality has risen sharply, driven mainly by high wage earners pulling away in a handful of large cities. Workers near the top of the distribution earn substantially more in large cities than elsewhere, and this gap has widened markedly since 1980. In contrast, wages near the bottom have grown more slowly in large cities than in smaller labor markets. This geographic asymmetry accounts for roughly half of the rise in national wage inequality, making geography central to the story of growing inequality in advanced nations.
@@ -24,20 +24,11 @@ We build the first harmonized database on spatial wage inequality from administr
 **Energy Prices and Populism** <br>
 with Fernanda Ballesteros and Carmen van Klaveren <br> 
 Draft in preparation
-<details> 
-<summary>Abstract</summary>
-tbd
-</details>
-<br>
+
 
 **Labor Mobility and Housing Costs** <br>
 with Britta Gehrke and Nicolas Sycrichas <br> 
 Draft in preparation
-<details> 
-<summary>Abstract</summary>
-tbd
-</details>
-<br>
 
 ---
 
